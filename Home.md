@@ -82,63 +82,8 @@ The API endpoints require bearer token authentication. Users must obtain a valid
     }
     ```
 **Possible Status Codes:**
-- 201 CREATED: The PIN status was successfully retrieved.
+- 20o OK: User has been updated successfully.
 - 401 Unauthorized: The user is not authenticated. Please ensure you include a valid bearer token in the request header.
-
-#### 1.5. Deposit
-- **Endpoint:** `/api/account/deposit`
-- **Method:** `POST`
-- **Authorization:** Bearer Token
-- **Request Body:**
-  ```json
-  {
-      "amount": 100.0,
-      "pin": "4321"
-  }
-  ```
-- **Description:** Deposits the specified amount into the user's account.
-- **Response:**
-  - Status Code: 200 OK
-  - Body:
-    ```json
-    {
-        "msg": "Cash deposited successfully"
-    }
-    ```
-
-**Possible Status Codes:**
-- 200 OK: The cash deposit was successful.
-- 400 Bad Request: The request body is missing or invalid.
-- 401 Unauthorized: The user is not authenticated or the provided PIN is incorrect. Please ensure you include a valid bearer token in the request header.
-- 404 Not Found: The user's account was not found.
-
-#### 1.6. Fund Transfer
-- **Endpoint:** `/api/account/fund-transfer`
-- **Method:** `POST`
-- **Authorization:** Bearer Token
-- **Request Body:**
-  ```json
-  {
-      "amount": 10.0,
-      "pin": "4321",
-      "targetAccountNumber": "556704"
-  }
-  ```
-- **Description:** Transfers the specified amount to another user's account.
-- **Response:**
-  - Status Code: 200 OK
-  - Body:
-    ```json
-    {
-        "msg": "Fund transferred successfully"
-    }
-    ```
-
-**Possible Status Codes:**
-- 200 OK: The fund transfer was successful.
-- 400 Bad Request: The request body is missing or invalid, or the account does not have sufficient balance.
-- 401 Unauthorized: The user is not authenticated or the provided PIN is incorrect. Please ensure you include a valid bearer token in the request header.
-- 404 Not Found: The user's source or target account was not found.
 
 #### 1.7. Transactions
 - **Endpoint:** `/api/account/transactions`
@@ -152,22 +97,6 @@ The API endpoints require bearer token authentication. Users must obtain a valid
 **Possible Status Codes:**
 - 200 OK: The list of transactions was successfully retrieved.
 - 401 Unauthorized: The user is not authenticated. Please ensure you include a valid bearer token in the request header.
-
-#### 1.8. Account Details
-- **Endpoint:** `/api/dashboard/account`
-- **Method:** `GET`
-- **Authorization:** Bearer Token
-- **Description:** Retrieves details of the user's account.
-- **Response:**
-  - Status Code: 200 OK
-  - Body: Account details object.
-
-**Possible Status Codes:**
-- 200 OK: The account details were successfully retrieved.
-- 401 Unauthorized: The user is not authenticated. Please
-
- ensure you include a valid bearer token in the request header.
-- 404 Not Found: The user's account was not found.
 
 ### 2. User Endpoints
 
