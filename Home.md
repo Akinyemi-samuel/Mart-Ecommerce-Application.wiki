@@ -66,6 +66,25 @@ The API endpoints require bearer token authentication. Users must obtain a valid
 - 401 Unauthorized: The user is not authenticated, the provided password is incorrect, or the old PIN is incorrect. Please ensure you include a valid bearer token in the request header.
 - 404 Not Found: The user's account was not found.
 
+#### 1.4. Update User Details
+- **Endpoint:** `/user/update/{userId}`
+- **Method:** `POST`
+- **Description:** Registers a new user's account.
+- **Request Body:**
+  - Status Code: 200 OK
+  - Path Variables: UserId
+  - Body:
+    ```json
+    {
+        "fullName": Akinyemi joseph,
+        "email": "akinyemisamuelayo@gmail.com",
+        "password": "samuel"
+    }
+    ```
+**Possible Status Codes:**
+- 201 CREATED: The PIN status was successfully retrieved.
+- 401 Unauthorized: The user is not authenticated. Please ensure you include a valid bearer token in the request header.
+
 #### 1.5. Deposit
 - **Endpoint:** `/api/account/deposit`
 - **Method:** `POST`
