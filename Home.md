@@ -7,7 +7,7 @@ Mart is an E-commerce project built using Angular(front-end) and Java(Spring boo
 The API endpoints require bearer token authentication. Users must obtain a valid access token and include it in the "Authorization" header with the "Bearer" scheme to access protected endpoints.
 
 **Base URL:**
-`https://amused-tooth-production.up.railway.app/`
+`https://mart-ecommerce-application.up.railway.app`
 
 ### 1. User Endpoints
 
@@ -25,11 +25,10 @@ The API endpoints require bearer token authentication. Users must obtain a valid
         "password": "sammy"
     }
     ```
-    
-
 **Possible Status Codes:**
 - 201 CREATED: The PIN status was successfully retrieved.
 - 401 Unauthorized: The user is not authenticated. Please ensure you include a valid bearer token in the request header.
+
 
 #### 1.2. Login User
 - **Endpoint:** `/user/login`
