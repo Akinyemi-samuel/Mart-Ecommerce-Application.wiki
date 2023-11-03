@@ -20,9 +20,9 @@ The API endpoints require bearer token authentication. Users must obtain a valid
   - Body:
     ```json
     {
-        "fullName": Akinyemi samuel,
-        "email": "akinyemisamuelayo@gmail.com",
-        "password": "sammy"
+        "fullName": "{value}",
+        "email": "{value}",
+        "password": "{value}"
     }
     ```
 **Possible Status Codes:**
@@ -36,8 +36,8 @@ The API endpoints require bearer token authentication. Users must obtain a valid
 - **Request Body:**
   ```json
   {
-      "email": "akinyemisamuelayo@gmail.com",
-      "password": "sammy"
+      "email": "{value}",
+      "password": "{value}"
   }
   ```
 - **Description:** Authenticate the user-details.
@@ -58,7 +58,7 @@ The API endpoints require bearer token authentication. Users must obtain a valid
 - **Description:** Updates the existing PIN for the user's account.
 - **Response:**
   - Status Code: 200 OK
-  - Body: Authenticated User details object.
+  - Headers: Bearer token.
 
 **Possible Status Codes:**
 - 200 OK: The PIN was successfully updated.
@@ -68,7 +68,7 @@ The API endpoints require bearer token authentication. Users must obtain a valid
 
 #### 1.4. Update User Details
 - **Endpoint:** `/user/update/{userId}`
-- **Method:** `POST`
+- **Method:** `PUT`
 - **Description:** Registers a new user's account.
 - **Request Body:**
   - Status Code: 200 OK
@@ -76,9 +76,9 @@ The API endpoints require bearer token authentication. Users must obtain a valid
   - Body:
     ```json
     {
-        "fullName": Akinyemi joseph,
-        "email": "akinyemisamuelayo@gmail.com",
-        "password": "samuel"
+        "fullName": {value},
+        "email": "{value}",
+        "password": "{value}"
     }
     ```
 **Possible Status Codes:**
