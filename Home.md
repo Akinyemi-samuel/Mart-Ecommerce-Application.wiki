@@ -76,7 +76,7 @@ The API endpoints require bearer token authentication. Users must obtain a valid
   - Body:
     ```json
     {
-        "fullName": {value},
+        "fullName": "{value}",
         "email": "{value}",
         "password": "{value}"
     }
