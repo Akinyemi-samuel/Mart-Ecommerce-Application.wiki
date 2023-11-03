@@ -43,7 +43,12 @@ The API endpoints require bearer token authentication. Users must obtain a valid
 - **Description:** Authenticate the user-details.
 - **Response:**
   - Status Code: 200 OK
-  - Body: Token.
+  - Body:
+    ```json
+    {
+        "token": "[JWT_TOKEN]"
+    }
+    ```
 
 **Possible Status Codes:**
 - 200 OK: Authentication successful.
@@ -58,7 +63,7 @@ The API endpoints require bearer token authentication. Users must obtain a valid
 - **Description:** Updates the existing PIN for the user's account.
 - **Response:**
   - Status Code: 200 OK
-  - Headers: Bearer token.
+  - Body: User Details Object.
 
 **Possible Status Codes:**
 - 200 OK: The PIN was successfully updated.
@@ -85,20 +90,7 @@ The API endpoints require bearer token authentication. Users must obtain a valid
 - 20o OK: User has been updated successfully.
 - 401 Unauthorized: The user is not authenticated. Please ensure you include a valid bearer token in the request header.
 
-#### 1.7. Transactions
-- **Endpoint:** `/api/account/transactions`
-- **Method:** `GET`
-- **Authorization:** Bearer Token
-- **Description:** Retrieves the list of transactions for the user's account.
-- **Response:**
-  - Status Code: 200 OK
-  - Body: List of transaction objects.
-
-**Possible Status Codes:**
-- 200 OK: The list of transactions was successfully retrieved.
-- 401 Unauthorized: The user is not authenticated. Please ensure you include a valid bearer token in the request header.
-
-### 2. User Endpoints
+### 2. Product Endpoints
 
 #### 2.1. Register User
 - **Endpoint:** `/api/users/register`
